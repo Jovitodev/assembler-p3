@@ -8,8 +8,8 @@ Montador que traduz programas em **Assembly Hack** (`.asm`) para **código de m�
 
 | Nome completo | Matrícula |
 | --- | --- |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
+| Daniel Nunes Duarte | 20250013550 |
+| João Victor Oliveira | 20260001375 |
 
 ## 🛠️ Linguagem
 
