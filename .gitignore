@@ -1,0 +1,15 @@
+# Binários gerados pelo go build
+/assembler
+/assembler.exe
+*.exe
+*.test
+*.out
+
+# Saídas geradas pelo montador
+*.hack
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
